@@ -21,10 +21,10 @@ document.addEventListener('DOMContentLoaded',()=>{
  if(year)year.textContent=String(new Date().getFullYear());
 
  const heroImages=[
-  '/illustrations/hero-community.svg',
-  '/illustrations/community-circle.svg',
-  '/illustrations/learning-together.svg',
-  '/illustrations/women-leadership.svg'
+  '/images/WhatsApp%20Image%202026-12-12%20at%208.20.13%20PM%20(1).jpeg',
+  '/images/WhatsApp%20Image%202026-12-12%20at%208.20.15%20PM%20(1).jpeg',
+  '/images/WhatsApp%20Image%202026-12-12%20at%208.20.16%20PM%20(1).jpeg',
+  '/images/WhatsApp%20Image%202026-12-12%20at%208.20.16%20PM.jpeg'
  ];
  const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
  document.querySelectorAll('.hero').forEach((hero)=>{

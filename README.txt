@@ -1,7 +1,7 @@
 # Jasiri Dada Initiatives — Website
 
 This responsive site includes the homepage and twelve inner pages. Its Node.js server serves the project files and supports the existing `/pages/` and `/assets/` links without requiring folder moves or third-party packages.
-Original illustrative SVG artwork is in `illustrations/`. Replace these placeholders only with approved images and informed consent, following the safeguarding guidance below.
+Original illustrative SVG artwork is in `illustrations/`; selected approved community photographs are in `images/` and included in Vercel's static build. Add or publish photos only with informed consent, following the safeguarding guidance below.
 
 ## Run locally
 1. Install Node.js if it is not already installed.
