@@ -16,7 +16,7 @@ const photos = [
 const htmlFiles = fs.readdirSync(root, { withFileTypes: true })
   .filter((entry) => entry.isFile() && entry.name.endsWith(".html"))
   .map((entry) => entry.name);
-const staticFiles = ["styles.css", "site.js", "jasiri-dada-logo.png"];
+const staticFiles = ["styles.css", "site.js", "jasiri-dada-logo.png", "sitemap.xml"];
 
 fs.mkdirSync(output, { recursive: true });
 
