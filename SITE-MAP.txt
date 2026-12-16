@@ -1,12 +1,12 @@
-Home — index.html
-About Us — about-us.html
-Our Approach — our-approach.html
-Our Programs — our-programs.html
-Women and Communities — women-and-communities.html
-The Issues We Address — issues-we-address.html
-Women's Leadership and Voice — leadership-and-voice.html
-Our Impact and Learning — impact-and-learning.html
-Safeguarding and Protection — safeguarding.html
-Get Involved — get-involved.html
-Resources and FAQs — resources-faqs.html
-Contact Us — contact-us.html
+Home — /
+About Us — /about
+Our Approach — /approach
+Our Programs — /programs
+Women and Communities — /women-and-communities
+The Issues We Address — /issues
+Women's Leadership and Voice — /leadership
+Our Impact and Learning — /impact
+Safeguarding and Protection — /safeguarding
+Get Involved — /get-involved
+Resources and FAQs — /resources
+Contact Us — /contact

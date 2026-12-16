@@ -7,6 +7,50 @@
     {
       "source": "/pages/:path*",
       "destination": "/:path*"
+    },
+    {
+      "source": "/about",
+      "destination": "/about-us.html"
+    },
+    {
+      "source": "/approach",
+      "destination": "/our-approach.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact-us.html"
+    },
+    {
+      "source": "/get-involved",
+      "destination": "/get-involved.html"
+    },
+    {
+      "source": "/impact",
+      "destination": "/impact-and-learning.html"
+    },
+    {
+      "source": "/issues",
+      "destination": "/issues-we-address.html"
+    },
+    {
+      "source": "/leadership",
+      "destination": "/leadership-and-voice.html"
+    },
+    {
+      "source": "/programs",
+      "destination": "/our-programs.html"
+    },
+    {
+      "source": "/resources",
+      "destination": "/resources-faqs.html"
+    },
+    {
+      "source": "/safeguarding",
+      "destination": "/safeguarding.html"
+    },
+    {
+      "source": "/women-and-communities",
+      "destination": "/women-and-communities.html"
     }
   ]
 }

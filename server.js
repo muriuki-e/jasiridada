@@ -16,6 +16,19 @@ const mimeTypes = {
   ".txt": "text/plain; charset=utf-8",
   ".webp": "image/webp",
 };
+const pageRoutes = {
+  "/about": "/about-us.html",
+  "/approach": "/our-approach.html",
+  "/contact": "/contact-us.html",
+  "/get-involved": "/get-involved.html",
+  "/impact": "/impact-and-learning.html",
+  "/issues": "/issues-we-address.html",
+  "/leadership": "/leadership-and-voice.html",
+  "/programs": "/our-programs.html",
+  "/resources": "/resources-faqs.html",
+  "/safeguarding": "/safeguarding.html",
+  "/women-and-communities": "/women-and-communities.html",
+};
 
 function respond(res, status, message, headOnly) {
   const body = Buffer.from(message);
@@ -50,6 +63,7 @@ const server = http.createServer(async (req, res) => {
 
   if (pathname === "/") pathname = "/index.html";
   pathname = pathname.replace(/^\/(?:pages|assets)(?=\/)/, "");
+  pathname = pageRoutes[pathname] || pathname;
 
   const filePath = path.resolve(root, `.${pathname}`);
   const relativePath = path.relative(root, filePath);

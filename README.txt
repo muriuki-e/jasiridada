@@ -11,7 +11,7 @@ Original illustrative SVG artwork is in `illustrations/`; selected approved comm
 To use a different local port, set the `PORT` environment variable before running `npm start`.
 
 ## Deploy to Vercel
-Import this repository into Vercel with the project root as the Root Directory. `vercel.json` runs `node build.js` and publishes its `public/` output, including the stylesheet, script, logo, illustrations and all HTML pages. It also maps existing `/pages/` navigation URLs to those published pages. Stylesheets and scripts use root-relative URLs.
+Import this repository into Vercel with the project root as the Root Directory. `vercel.json` runs `node build.js` and publishes its `public/` output, including the stylesheet, script, logo, illustrations and all HTML pages. It maps clean page routes (such as `/contact`) and existing `/pages/` URLs to those published pages. Stylesheets and scripts use root-relative URLs.
 
 ## Visual identity
 - Deep Burgundy: #70283E
